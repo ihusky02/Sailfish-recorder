@@ -1,0 +1,16 @@
+[Unit]
+Description=FishRecord Native Sailfish OS Screen Recording Daemon
+After=lipstick.service pulseaudio.service
+Wants=lipstick.service
+
+[Service]
+Type=simple
+Environment=WAYLAND_DISPLAY=../../display/wayland-0
+Environment=XDG_RUNTIME_DIR=%t
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /usr/share/harbour-fishrecord/daemon/fishrecord-daemon.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=post-user-session.target default.target

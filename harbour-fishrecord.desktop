@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=harbour-fishrecord
+Exec=sailfish-qml harbour-fishrecord
+Name=FishRecord
+Name[pl]=Nagrywanie ekranu
+Comment=Native Sailfish OS screen & audio recorder
+Comment[pl]=Natywne nagrywanie ekranu i dźwięku w Sailfish OS
+Categories=AudioVideo;Recorder;Utility;
+
+[X-Sailjail]
+Sandboxing=Disabled

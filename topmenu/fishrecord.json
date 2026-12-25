@@ -1,0 +1,14 @@
+{
+    "entries": [
+        {
+            "path": "system_settings/look_and_feel/topmenu/fishrecord/enable_switch",
+            "type": "custom",
+            "translation_id": "Nagrywanie ekranu",
+            "icon": "/usr/share/harbour-fishrecord/icons/icon-m-fishrecord.png",
+            "params": {
+                "source": "/usr/share/jolla-settings/pages/fishrecord/EnableSwitch.qml",
+                "type": "grid"
+            }
+        }
+    ]
+}

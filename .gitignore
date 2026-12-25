@@ -1,0 +1,6 @@
+*.o
+*.pyc
+__pycache__/
+.DS_Store
+src/fishrecord-capture
+build/
