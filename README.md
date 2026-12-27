@@ -6,7 +6,7 @@ A native screen and audio recorder for **Sailfish OS 4/5** with a built-in **Qui
 
 - **Quick Settings (Top Menu) Toggle:** Start and stop screen recording with a single tap from anywhere in Sailfish OS. Shows a live countdown and `REC MM:SS` timer right on the Quick Settings tile with an active red indicator icon.
 - **Direct Lipstick Wayland Capture (No VNC Overhead):** Uses a lightweight native C capture engine (`fishrecord-capture`) talking directly to the Lipstick compositor via the `lipstick_recorder_manager` Wayland protocol, handling `y_inverted` readback, downscaling, RGBA-to-YUV conversion, and steady constant-framerate (CFR) pacing.
-- **System & Microphone Audio Recording (PulseAudio):** Capture internal system audio (including Android / Waydroid apps via the active PulseAudio `.monitor` sink), microphone input, both mixed together, or video-only.
+- **System & Microphone Audio Recording (PulseAudio):** Capture internal system audio via the active PulseAudio `.monitor` sink, microphone input, both mixed together, or video-only.
 - **Clean MP4 Output Ready for Gallery:** Encodes and muxes MP4 files (`+faststart`) into `~/Videos/FishRecord/` and notifies Tracker so recordings appear immediately in the native Sailfish Gallery app.
 - **Native Silica App & Active Cover:** Configurable resolution (`Native`, `1080p`, `720p`, `540p`), frame rate (`24` / `30` / `60 FPS`), video bitrate (`4`–`16 Mbps`), countdown (`0` / `3` / `5 s`), device diagnostics, and a built-in list of recent recordings (tap to play, press-and-hold to delete).
 - **Automatic UI Localization:** Automatically renders in English or Polish based on your Sailfish OS system locale.
